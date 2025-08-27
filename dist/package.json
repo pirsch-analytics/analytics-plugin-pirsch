@@ -1,5 +1,5 @@
 {
-  "name": "@analytics/plugin-pirsch",
+  "name": "analytics-plugin-pirsch",
   "version": "1.0.0",
   "description": "Pirsch support for the analytics abstraction layer by David Wells.",
   "main": "dist/pirsch.js",
