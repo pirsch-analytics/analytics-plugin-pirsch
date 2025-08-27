@@ -1,0 +1,36 @@
+{
+  "name": "@analytics/plugin-pirsch",
+  "version": "1.0.0",
+  "description": "Pirsch support for the analytics abstraction layer by David Wells.",
+  "main": "dist/pirsch.js",
+  "scripts": {
+    "clean": "rm -rf ./dist",
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "package-dist": "rm -rf dist/ && npm run build && cp package.json LICENSE README.md CHANGELOG.md dist/",
+    "release": "npm run package-dist && npm publish dist/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pirsch-analytics/analytics-plugin-pirsch.git"
+  },
+  "keywords": [
+    "pirsch",
+    "analytics",
+    "abstraction",
+    "layer"
+  ],
+  "author": "Emvi Software GmbH",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/pirsch-analytics/analytics-plugin-pirsch/issues"
+  },
+  "homepage": "https://github.com/pirsch-analytics/analytics-plugin-pirsch#readme",
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "analytics": "^0.8.19",
+    "pirsch-sdk": "^2.9.1"
+  }
+}
